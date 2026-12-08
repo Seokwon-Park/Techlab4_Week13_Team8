@@ -1,7 +1,7 @@
 # Techlab4_Week13_Team8 — 물리(PhysX), 블루프린트, 에디터 편의 기능
 
 > 크래프톤 정글 게임테크랩 4기 · 13주차 (2026-11-19 ~ 2026-11-25) · 8팀
-> 12주차 엔진을 옮겨와서 시작했습니다 (`Seokwon-Park/Techlab4_Week12_Team8@47f1324`).
+> 12주차 엔진을 옮겨와서 시작했습니다 (`Seokwon-Park/Techlab4_Week12_Team8@cc3ca00`).
 
 ## 개요
 
